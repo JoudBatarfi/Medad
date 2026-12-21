@@ -1,4 +1,4 @@
-# 📚 Medad - Arabic Digital Publishing Platform  
+# Medad - Arabic Digital Publishing Platform  
 
 **Medad** is a platform designed to inspire creativity and support aspiring authors, connecting passionate readers with emerging writers in a vibrant literary community that celebrates Arabic storytelling.
 
