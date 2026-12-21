@@ -4,11 +4,6 @@
 
 ---
 
-## 🎯 Live Demo  
-Experience the platform: https://medad-olive.vercel.app/ 
-
----
-
 ## ✨ Platform Highlights  
 
 ### For Writers ✍️  
